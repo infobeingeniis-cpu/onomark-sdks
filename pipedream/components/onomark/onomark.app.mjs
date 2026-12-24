@@ -3,8 +3,9 @@ import { axios } from "@pipedream/platform";
 /**
  * ONOMARK API app for Pipedream.
  *
- * Trademark answers for the US & Canada, plus EU VAT, IBAN and email
- * validation. Auth is a single API key sent as the `x-api-key` header
+ * Trademark answers for nine registers (US & EU live; Canada, Singapore,
+ * Brazil, Chile, Colombia, Peru and Ecuador from ONOMARK's own register
+ * databases), plus EU VAT, IBAN and email validation. Auth is a single API key sent as the `x-api-key` header
  * (custom auth field `api_key`, wired when the app is registered).
  *
  * Get a key in the developer panel: https://onomark.com/developers/panel/

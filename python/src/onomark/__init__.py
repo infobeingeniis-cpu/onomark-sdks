@@ -144,10 +144,12 @@ class Onomark:
         countries: Optional[list] = None,
         limit: Optional[int] = None,
     ) -> ApiResponse:
-        """Trademark answers for the US & Canada (100 → 50 credits by volume).
+        """Trademark answers for nine registers (100 → 50 credits by volume).
 
-        Returns a verdict, up to 10 matches and a plain-language risk
-        explanation.
+        The US and EU are queried live; Canada, Singapore, Brazil, Chile,
+        Colombia, Peru and Ecuador are answered from ONOMARK's own register
+        databases, each with its coverage note. Returns a verdict, up to 10
+        matches per register and a plain-language risk explanation.
         """
         body: dict[str, Any] = {"name": name}
         if countries is not None:

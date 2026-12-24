@@ -2,8 +2,10 @@
 
 Official thin clients and tool integrations for the
 [ONOMARK API](https://onomark.com/developers/) — trademark answers per query
-for the United States and Canada (verdict, matches and a plain-language risk
-explanation), plus European validations (VAT with consultation number, IBAN
+for nine registers — the United States and the European Union queried live,
+and Canada, Singapore, Brazil, Chile, Colombia, Peru and Ecuador answered
+from ONOMARK's own register databases, each with its coverage note (verdict,
+matches and a plain-language risk explanation), plus European validations (VAT with consultation number, IBAN
 structure, email format and mail-server checks, and an SME combined check).
 
 API contract (OpenAPI 3.1):

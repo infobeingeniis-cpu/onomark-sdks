@@ -113,10 +113,12 @@ class Onomark {
   }
 
   /**
-   * Trademark answers for the US & Canada (100 → 50 credits by monthly
-   * volume). Returns a verdict, up to 10 matches and a plain-language
+   * Trademark answers for nine registers (100 → 50 credits by monthly
+   * volume): US and EU queried live; Canada, Singapore, Brazil, Chile,
+   * Colombia, Peru and Ecuador from ONOMARK's own register databases.
+   * Returns a verdict, up to 10 matches per register and a plain-language
    * risk explanation.
-   * @param {{name: string, countries?: Array<'US'|'CA'>, limit?: number}} input
+   * @param {{name: string, countries?: Array<'US'|'EU'|'CA'|'SG'|'BR'|'CL'|'CO'|'PE'|'EC'>, limit?: number}} input
    */
   searchTrademarks(input) {
     return this._post('/v1/trademarks/search', input);

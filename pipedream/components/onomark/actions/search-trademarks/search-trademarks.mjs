@@ -2,9 +2,9 @@ import onomark from "../../onomark.app.mjs";
 
 export default {
   key: "onomark-search-trademarks",
-  name: "Search Trademarks (US & Canada)",
+  name: "Search Trademarks (9 registers)",
   description:
-    "Get a trademark verdict, up to 10 matches and a plain-language risk explanation for a name in the US and Canadian registers. [See the documentation](https://onomark.com/developers/) (100 → 50 credits by monthly volume)",
+    "Get a trademark verdict, up to 10 matches per register and a plain-language risk explanation for a name across nine registers: the US and EU queried live, and Canada, Singapore, Brazil, Chile, Colombia, Peru and Ecuador from ONOMARK's own register databases, each with its coverage note. [See the documentation](https://onomark.com/developers/) (100 → 50 credits by monthly volume)",
   version: "0.0.1",
   type: "action",
   props: {
@@ -17,8 +17,8 @@ export default {
     countries: {
       type: "string[]",
       label: "Countries",
-      description: "Registers to search. Defaults to both US and CA",
-      options: ["US", "CA"],
+      description: "Registers to search (US and EU live; CA, SG, BR, CL, CO, PE and EC from ONOMARK's own databases). Defaults to US and CA",
+      options: ["US", "EU", "CA", "SG", "BR", "CL", "CO", "PE", "EC"],
       optional: true,
     },
     limit: {

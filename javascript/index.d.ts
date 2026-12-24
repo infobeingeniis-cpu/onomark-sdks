@@ -60,7 +60,7 @@ export interface SmeBundleResult {
 export type TrademarkVerdict = 'conflict' | 'high_risk' | 'review' | 'clear';
 
 export interface TrademarkMatch {
-  country: 'US' | 'CA';
+  country: 'US' | 'EU' | 'CA' | 'SG' | 'BR' | 'CL' | 'CO' | 'PE' | 'EC';
   denominacion: string;
   titular: string | null;
   clases: unknown;

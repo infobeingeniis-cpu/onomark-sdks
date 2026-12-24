@@ -1,7 +1,10 @@
 # onomark — JavaScript / TypeScript client for the ONOMARK API
 
-One API for two jobs: **trademark answers per query for the United States and
-Canada** (verdict, matches and a plain-language risk explanation — answers only,
+One API for two jobs: **trademark answers per query for nine registers — the
+United States and the European Union queried live, and Canada, Singapore,
+Brazil, Chile, Colombia, Peru and Ecuador answered from ONOMARK's own
+register databases, each with its coverage note** (verdict, matches and a
+plain-language risk explanation — answers only,
 never raw register data), and **European validations** (VAT with consultation
 number, IBAN structure, email format and mail-server checks, and an SME
 combined check).
@@ -31,7 +34,7 @@ import { Onomark } from 'onomark';
 
 const client = new Onomark('onmk_tu_clave'); // your key from the developer panel
 
-// Trademark answers for the US & Canada (100 → 50 credits by monthly volume)
+// Trademark answers for nine registers (100 → 50 credits by monthly volume)
 const check = await client.searchTrademarks({ name: 'nike', countries: ['US', 'CA'] });
 console.log(check.data.verdict);      // "conflict"
 console.log(check.data.explanation);  // "An identical live trademark was found..."

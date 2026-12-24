@@ -4,7 +4,7 @@
     "email": "support@onomark.com",
     "url": "https://github.com/infobeingeniis-cpu/onomark-sdks/issues"
   },
-  "description": "Thin JavaScript/TypeScript client for the ONOMARK API: trademark answers for the US & Canada, plus EU VAT, IBAN and email validation.",
+  "description": "Thin JavaScript/TypeScript client for the ONOMARK API: trademark answers for nine registers (US & EU live; Canada, Singapore, Brazil, Chile, Colombia, Peru and Ecuador from ONOMARK's own register databases), plus EU VAT, IBAN and email validation.",
   "engines": {
     "node": ">=18"
   },
