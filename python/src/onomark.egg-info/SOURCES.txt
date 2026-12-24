@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/onomark/__init__.py
+src/onomark.egg-info/PKG-INFO
+src/onomark.egg-info/SOURCES.txt
+src/onomark.egg-info/dependency_links.txt
+src/onomark.egg-info/top_level.txt
+tests/test_client.py

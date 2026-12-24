@@ -1,0 +1,49 @@
+{
+  "author": "ONOMARK <support@onomark.com>",
+  "bugs": {
+    "email": "support@onomark.com",
+    "url": "https://github.com/infobeingeniis-cpu/onomark-sdks/issues"
+  },
+  "description": "Thin JavaScript/TypeScript client for the ONOMARK API: trademark answers for the US & Canada, plus EU VAT, IBAN and email validation.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "default": "./index.cjs",
+      "import": "./index.mjs",
+      "require": "./index.cjs",
+      "types": "./index.d.ts"
+    }
+  },
+  "files": [
+    "index.cjs",
+    "index.mjs",
+    "index.d.ts",
+    "README.md"
+  ],
+  "homepage": "https://onomark.com/developers/",
+  "keywords": [
+    "trademark",
+    "trademark-search",
+    "vat-validation",
+    "iban-validation",
+    "email-validation",
+    "onomark",
+    "api-client"
+  ],
+  "license": "MIT",
+  "main": "./index.cjs",
+  "module": "./index.mjs",
+  "name": "onomark",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/infobeingeniis-cpu/onomark-sdks.git"
+  },
+  "scripts": {
+    "test": "node --test test/client.test.cjs"
+  },
+  "type": "commonjs",
+  "types": "./index.d.ts",
+  "version": "1.0.0"
+}

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "onomark"
+version = "1.0.0"
+description = "Thin Python client for the ONOMARK API: trademark answers for the US & Canada, plus EU VAT, IBAN and email validation."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "ONOMARK", email = "support@onomark.com" }
+]
+keywords = [
+  "trademark",
+  "trademark-search",
+  "vat-validation",
+  "iban-validation",
+  "email-validation",
+  "onomark",
+  "api-client",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://onomark.com/developers/"
+Documentation = "https://github.com/infobeingeniis-cpu/onomark-api"
+Repository = "https://github.com/infobeingeniis-cpu/onomark-sdks"
+Issues = "https://github.com/infobeingeniis-cpu/onomark-sdks/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
