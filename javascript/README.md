@@ -48,9 +48,20 @@ Every successful call resolves with the API envelope:
   data: { /* the endpoint's result object */ },
   credits_charged: 100,
   balance_after: 900,
-  latency_ms: 1430
+  latency_ms: 1430,
+  usage_id: "3f8a1c2e-9b4d-4e5f-a6b7-c8d9e0f1a2b3",
+  delivery_status: "pending",
+  delivery: { confirm_endpoint: "/v1/usage/confirm", recover_endpoint: "/v1/usage/recover", confirm_window_hours: 24, result_retention_days: 7 }
 }
 ```
+
+**No charged answer is ever lost.** The full result of every charged call is
+stored server-side under its `usage_id` for 7 days: if a response is lost in
+transit, the same result can be recovered free of charge — you never pay twice
+for the same answer. The 1.1.1 release of this SDK confirms each delivery
+automatically and recovers a cut-off response transparently; on any version
+you can also drive the protocol yourself with the API's
+`/v1/usage/confirm`, `/v1/usage/recover` and `/v1/usage/pending` endpoints.
 
 ## Methods
 

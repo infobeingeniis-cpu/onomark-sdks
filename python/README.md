@@ -40,7 +40,16 @@ print(check.balance_after)        # 900
 ```
 
 Every successful call returns an `ApiResponse` with the envelope fields
-`data`, `credits_charged`, `balance_after` and `latency_ms`.
+`data`, `credits_charged`, `balance_after`, `latency_ms` — plus the delivery
+fields `usage_id`, `delivery_status` and `recovered`.
+
+**No charged answer is ever lost.** The full result of every charged call is
+stored server-side under its `usage_id` for 7 days. This SDK (1.1.2) confirms
+each delivery automatically and, if a response is cut off in transit, recovers
+the very same stored result transparently — the returned `ApiResponse` then
+carries `recovered=True`, with no second charge and no code changes on your
+side. You can also drive the protocol yourself with the API's
+`/v1/usage/confirm`, `/v1/usage/recover` and `/v1/usage/pending` endpoints.
 
 ## Methods
 
